@@ -2967,8 +2967,8 @@ public class ChatMessagePollBubbleContentNode: ChatMessageBubbleContentNode {
                     }
                     var votedFor = Set<Data>()
                     let showsResultsBeforeVoting = AyuSettings.current.showPollResultsBeforeVoting && !poll.hideResultsUntilClose
+                    var didVote = false
                     if let voters = voters, let totalVoters = poll.results.totalVoters {
-                        var didVote = false
                         for voter in voters {
                             if voter.selected {
                                 didVote = true
